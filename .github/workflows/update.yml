@@ -4,9 +4,11 @@ on:
   schedule:
     # Žrebovanie je v utorok a piatok cca o 20:00 (náš čas). GitHub počíta v UTC
     # (zima = náš čas −1 h, leto = −2 h) a pri plnom :00 sa často oneskoruje, preto :37.
-    - cron: "37 20 * * 2,5"   # ut+pi 21:37 (v lete 22:37) – hlavný beh po žrebovaní
-    - cron: "37 22 * * 2,5"   # ut+pi 23:37 (v lete 0:37) – kontrolný beh, doplnenie výhier
-    - cron: "37 6 * * 3,6"    # st+so 7:37 (v lete 8:37) – ranná poistka (konečné výhry, výpadky)
+    # GitHub naplánované behy niekedy oneskorí o hodiny alebo úplne vynechá
+    # (napr. 1.12.2026 sa nespustil ani jeden), preto je behov viac.
+    # Beh bez nového ťahu nič nemení (commit sa robí len pri zmene).
+    - cron: "37 20,21,22 * * 2,5"          # ut+pi 21:37, 22:37, 23:37 (v lete +1 h)
+    - cron: "37 0,4,6,9,13,17 * * 3,6"     # st+so 1:37, 5:37, 7:37, 10:37, 14:37, 18:37 – poistky
   workflow_dispatch: {}
 
 permissions:
