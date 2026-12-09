@@ -14204,5 +14204,153 @@
    ],
    "winnersSK": 6593
   }
+ ],
+ "2026-12-08": [
+  {
+   "tier": 1,
+   "hits": "5+2",
+   "amountEUR": 0,
+   "winners": [],
+   "winnersSK": 0
+  },
+  {
+   "tier": 2,
+   "hits": "5+1",
+   "amountEUR": 1395179.1,
+   "winners": [
+    {
+     "count": 1,
+     "country": "Nemecko"
+    }
+   ],
+   "winnersSK": 0
+  },
+  {
+   "tier": 3,
+   "hits": "5+0",
+   "amountEUR": 157363.2,
+   "winners": [
+    {
+     "count": 2,
+     "country": "Nemecko"
+    },
+    {
+     "count": 1,
+     "country": "Maďarsko"
+    },
+    {
+     "count": 1,
+     "country": "Švédsko"
+    },
+    {
+     "count": 1,
+     "country": "Grécko"
+    }
+   ],
+   "winnersSK": 0
+  },
+  {
+   "tier": 4,
+   "hits": "4+2",
+   "amountEUR": 4055.7,
+   "winners": [],
+   "winnersSK": 0
+  },
+  {
+   "tier": 5,
+   "hits": "4+1",
+   "amountEUR": 274.5,
+   "winners": [
+    {
+     "count": 11,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 11
+  },
+  {
+   "tier": 6,
+   "hits": "3+2",
+   "amountEUR": 143.7,
+   "winners": [
+    {
+     "count": 38,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 38
+  },
+  {
+   "tier": 7,
+   "hits": "4+0",
+   "amountEUR": 118.7,
+   "winners": [
+    {
+     "count": 29,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 29
+  },
+  {
+   "tier": 8,
+   "hits": "2+2",
+   "amountEUR": 22.2,
+   "winners": [
+    {
+     "count": 451,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 451
+  },
+  {
+   "tier": 9,
+   "hits": "3+1",
+   "amountEUR": 16.7,
+   "winners": [
+    {
+     "count": 604,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 604
+  },
+  {
+   "tier": 10,
+   "hits": "3+0",
+   "amountEUR": 16.7,
+   "winners": [
+    {
+     "count": 1199,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 1199
+  },
+  {
+   "tier": 11,
+   "hits": "1+2",
+   "amountEUR": 11.6,
+   "winners": [
+    {
+     "count": 2014,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 2014
+  },
+  {
+   "tier": 12,
+   "hits": "2+1",
+   "amountEUR": 8.6,
+   "winners": [
+    {
+     "count": 8062,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 8062
+  }
  ]
 }
