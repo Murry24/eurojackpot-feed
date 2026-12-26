@@ -15006,5 +15006,145 @@
    ],
    "winnersSK": 8041
   }
+ ],
+ "2026-12-25": [
+  {
+   "tier": 1,
+   "hits": "5+2",
+   "amountEUR": 0,
+   "winners": [],
+   "winnersSK": 0
+  },
+  {
+   "tier": 2,
+   "hits": "5+1",
+   "amountEUR": 2277645.4,
+   "winners": [
+    {
+     "count": 1,
+     "country": "Nemecko"
+    }
+   ],
+   "winnersSK": 0
+  },
+  {
+   "tier": 3,
+   "hits": "5+0",
+   "amountEUR": 321121.5,
+   "winners": [
+    {
+     "count": 1,
+     "country": "Slovensko"
+    },
+    {
+     "count": 3,
+     "country": "Nemecko"
+    }
+   ],
+   "winnersSK": 1
+  },
+  {
+   "tier": 4,
+   "hits": "4+2",
+   "amountEUR": 5885.3,
+   "winners": [],
+   "winnersSK": 0
+  },
+  {
+   "tier": 5,
+   "hits": "4+1",
+   "amountEUR": 353.1,
+   "winners": [
+    {
+     "count": 12,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 12
+  },
+  {
+   "tier": 6,
+   "hits": "3+2",
+   "amountEUR": 162,
+   "winners": [
+    {
+     "count": 15,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 15
+  },
+  {
+   "tier": 7,
+   "hits": "4+0",
+   "amountEUR": 123.9,
+   "winners": [
+    {
+     "count": 20,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 20
+  },
+  {
+   "tier": 8,
+   "hits": "2+2",
+   "amountEUR": 25.4,
+   "winners": [
+    {
+     "count": 239,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 239
+  },
+  {
+   "tier": 9,
+   "hits": "3+1",
+   "amountEUR": 22,
+   "winners": [
+    {
+     "count": 370,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 370
+  },
+  {
+   "tier": 10,
+   "hits": "3+0",
+   "amountEUR": 18.3,
+   "winners": [
+    {
+     "count": 857,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 857
+  },
+  {
+   "tier": 11,
+   "hits": "1+2",
+   "amountEUR": 11.9,
+   "winners": [
+    {
+     "count": 1618,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 1618
+  },
+  {
+   "tier": 12,
+   "hits": "2+1",
+   "amountEUR": 10.3,
+   "winners": [
+    {
+     "count": 5409,
+     "country": "Slovensko"
+    }
+   ],
+   "winnersSK": 5409
+  }
  ]
 }
